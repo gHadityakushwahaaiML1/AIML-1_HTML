@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Product Page - Simple</title>
+    <link rel="stylesheet" href="Experiment-6.css">
+</head>
+
+
+  /*Simple reset*/
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+}
+
+/*layout*/
+body{
+    background-color: #f7f8fb;
+    color:#111;
+    padding: 20px;
+}
+
+/*header (block element)*/
+.site-header{
+    display:block;
+    background:#222;
+    text-align: center;
+    margin-bottom:20px;
+}
+
+.container{max-width: 420px; margin: 0 auto;}
+
+.product-card{
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 12px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+
+
+
+
+.product-img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+/*text styling*/
+.product-title{
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+<body>
+
+    <header class = "site-header">
+        <h1>ShopEasy</h1>
+    </header>
+
+    <main class = "container">
+      <section class = "product-card">
+        <img class="product-image" src="T-SHIRT.jpg" alt="Product"3 width="400" height="400">
+        <h2 class="product-title">Classic Cotton T-Shirt</h2>
+        <p class="product-description">Soft,breathable cotton. Regular fit. Available in multiple colors and sizes.</p>
+
+        <div class="price-row">
+          <span class="price">&#8377;799</span>
+          <span class="old price">&#8377;1199X</span>
+        </div>
+
+        <button class="add-to-cart">Add to Cart</button>
+      </section>
+    </main>
+
+    <p>Aditya Kushwaha
+      AIML1
+    </p>
+
+</body>
+</html>

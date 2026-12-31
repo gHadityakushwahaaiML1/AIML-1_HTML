@@ -1,0 +1,275 @@
+<!DOCTYPE HTML>
+<HTML>
+    <HEAD>
+        <TITLE> Online Course Landing Page</TITLE>
+    </HEAD>
+     <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: white; 
+            color: grey;
+            font-size: 16px;           
+            line-height: 1.6;
+        }
+        header {
+            background-color: blue;
+            color: white;
+            display: flex;             
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;        
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: lightblue;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;             
+            gap: 25px;
+        }
+        nav ul li a {
+            color: white;
+            font-size: 16px;
+            padding: 5px 10px;
+            border-radius: 4px;        
+            transition: background-color 0.3s, color 0.3s;
+        }
+        nav ul li a:hover {
+            background-color: darkblue;
+            color: lightblue;
+        }
+        .welcome {
+            background-color: pink; 
+            color: white;
+            text-align: center;
+            padding: 60px 20px;       
+            margin-bottom: 30px;       
+        }
+        .welcome h1 {
+            font-size: 36px;          
+            margin-bottom: 15px;
+        }
+        .welcome p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .courses-section {
+            padding: 20px 40px 50px;
+            text-align: center;
+        }
+        .courses-section h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: blue;
+        }
+        .course-container {
+            display: flex;            
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+       .course-card {
+            background-color: white;
+            width: 300px;
+            border-radius: 10px;      
+            box-shadow: 0 4px 10px #1e293b(0, 0, 0, 0.12); 
+            text-align: left;
+            display: flex;             
+            flex-direction: column;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px #1e293b(0, 0, 0, 0.2);
+        }
+
+        .course-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .course-info {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .course-info h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: blue;
+        }
+
+        .course-info p {
+            font-size: 14px;
+            color: grey;
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .fee {
+            font-size: 18px;
+            font-weight: bold;
+            color: lightblue;
+            margin-bottom: 15px;
+        }
+
+        
+        .enroll-btn {
+            display: block;
+            text-align: center;
+            background-color: #1e293b;
+            color: white;
+            padding: 12px 18px;        
+            border-radius: 6px;        
+            font-size: 15px;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+       
+        .enroll-btn:hover {
+            background-color: lightskyblue;
+            transform: scale(1.03);
+        }
+
+        
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px 20px;
+            }
+
+            .welcome h1 {
+                font-size: 28px;
+            }
+
+            .courses-section {
+                padding: 20px;
+            }
+
+            .course-card {
+                width: 45%;
+                min-width: 260px;
+            }
+        }
+
+        
+        @media (max-width: 480px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .welcome {
+                padding: 40px 15px;
+            }
+
+            .welcome h1 {
+                font-size: 24px;
+            }
+
+            .welcome p {
+                font-size: 15px;
+            }
+
+            .course-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header>
+        <div class="logo">TechLearn</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="welcome" id="home">
+        <h1>Welcome to TechLearn Academy</h1>
+        <p>
+           learn with your pace with expert instructurs
+    </section>
+
+    
+    <section class="courses-section" id="courses">
+        <h2>Our Popular Courses</h2>
+
+        <div class="course-container">
+            
+            <div class="course-card">
+                <img src="C:\github folder\AIML-1_HTML\web d pa2.webp" alt="Web Development">
+                <div class="course-info">
+                    <h3>Web Development Bootcamp</h3>
+                    <p>Master HTML5, CSS3, Flexbox, and responsive web design to build modern websites from scratch.</p>
+                    <div class="fee">Fee: ₹999</div>
+                    <a href="#" class="enroll-btn">Enroll Now</a>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card">
+                <img src="C:\github folder\AIML-1_HTML\python course image.jpg" alt="Python Programming">
+                <div class="course-info">
+                    <h3>Python for Beginners</h3>
+                    <p>Learn Python fundamentals, loops, functions, and basic problem solving for engineering.</p>
+                    <div class="fee">Fee: ₹1,299</div>
+                    <a href="#" class="enroll-btn">Enroll Now</a>
+                </div>
+            </div>
+
+            
+            <div class="course-card">
+                <img src="C:\github folder\AIML-1_HTML\c++  course image.jpeg" alt="C++ Programming">
+                <div class="course-info">
+                    <h3>C++ & Data Structures</h3>
+                    <p>Build a strong foundation in C++ programming, OOP concepts, and basic algorithms.</p>
+                    <div class="fee">Fee: ₹1,499</div>
+                    <a href="#" class="enroll-btn">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 TechLearn Academy. All Rights Reserved.</p>
+        <p>Contact: support@techlearn.edu | +91 98765 43210</p>
+    </footer>
+
+</body>
+</html>
+        
